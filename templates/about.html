@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}About — PDFusion{% endblock %}
+
+{% block content %}
+<div class="about-page">
+    <h1>About PDFusion</h1>
+    <p>PDFusion is a lightweight, privacy-first PDF merging tool built with Flask. Everything runs on your local machine — no files are ever uploaded to a remote server.</p>
+    <p>It was built as a simple alternative to the dozens of online PDF tools that require you to hand over sensitive documents to third-party services. With PDFusion, you stay in control.</p>
+    <p>The goal is to keep it small and focused: merge PDFs, preserve quality, make it dead simple to use.</p>
+
+    <h2 style="margin-top:40px; margin-bottom:12px; font-size:1.2rem;">Built with</h2>
+    <div class="tech-list">
+        <span class="tech-badge">Python 3</span>
+        <span class="tech-badge">Flask</span>
+        <span class="tech-badge">PyPDF2</span>
+        <span class="tech-badge">HTML5</span>
+        <span class="tech-badge">CSS3</span>
+        <span class="tech-badge">Vanilla JS</span>
+    </div>
+</div>
+{% endblock %}
